@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Rizal Family</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <section id="home-screen" class="screen">
+        <div class="welcome-content">
+            <p class="subtitle">A HISTORICAL FAMILY ARCHIVE</p>
+            <h1>The Rizal Family</h1>
+            <p>A Legacy Through Generations</p>
+            <button id="explore-btn" type="button">Explore Family Tree</button>
+        </div>
+
+        <footer class="welcome-credit">
+            <p class="credit-label">A School Project by</p>
+            <p class="credit-name">CHARITY C. ALMENCION</p>
+            <p class="credit-role">Computer Science Student | 2026</p>
+        </footer>
+    </section>
+    <section id="tree-screen" class="screen hidden">
+        <header class="tree-header">
+            <h1>The Rizal Family Tree</h1>
+            <button id="back-btn" type="button">Back to Home</button>
+        </header>
+
+        <main id="tree-container"></main>
+
+        <footer class="tree-credit">
+            A School Project by CHARITY C. ALMENCION · Computer Science Student | 2026
+        </footer>
+    </section>
+    <div id="profile-modal"
+         class="modal hidden"
+         role="dialog"
+         aria-modal="true"
+         aria-hidden="true"
+         aria-labelledby="profile-name"
+         aria-describedby="profile-info">
+
+        <div class="modal-content">
+
+            <button id="close-modal"
+                    class="close-modal"
+                    type="button"
+                    aria-label="Close profile">×</button>
+
+            <div class="profile-details">
+
+                <p class="profile-kicker">THE RIZAL FAMILY · HISTORICAL ARCHIVE</p>
+
+                <h2 id="profile-name">Full Historical Name</h2>
+
+                <div class="profile-photo">
+                    <div id="profile-placeholder"
+                         class="profile-placeholder"
+                         aria-hidden="true"></div>
+
+                    <img id="profile-image"
+                         alt="Family member portrait"
+                         hidden>
+                </div>
+
+                <div class="profile-fact profile-biography">
+                    <h3>Biography</h3>
+                    <p id="profile-info">Biography will appear here.</p>
+                </div>
+
+                <div class="profile-fact profile-sources">
+                    <h3>Historical Sources</h3>
+                    <ul id="profile-sources"></ul>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
